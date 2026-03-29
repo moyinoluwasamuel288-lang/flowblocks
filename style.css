@@ -1,0 +1,22 @@
+body {
+  background: black;
+  color: white;
+  text-align: center;
+}
+
+#grid {
+  display: grid;
+  grid-template-columns: repeat(5, 60px);
+  gap: 5px;
+  justify-content: center;
+}
+
+.cell {
+  width: 60px;
+  height: 60px;
+  background: #222;
+}
+
+#pieces {
+  margin-top: 20px;
+}
